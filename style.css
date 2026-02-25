@@ -50,3 +50,12 @@ button:hover {
 button:active {
     background-color: #ccc;
 }
+
+button:nth-child(16) {
+    background-color: #ff4444;
+    color: white;
+}
+
+button:nth-child(16):hover {
+    background-color: #ff3333;
+}
